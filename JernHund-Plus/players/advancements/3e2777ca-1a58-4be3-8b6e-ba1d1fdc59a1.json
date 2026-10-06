@@ -6665,12 +6665,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/crimson_hanging_sign": {
-    "criteria": {
-      "has_stripped_logs": "2025-01-07 00:23:07 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/purple_candle": {
     "criteria": {
       "has_purple_dye": "2025-01-07 01:34:37 +0000"
@@ -7031,18 +7025,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/combat/dye_purple_harness": {
-    "criteria": {
-      "has_needed_dye": "2026-05-26 23:23:22 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/dye_purple_bed": {
-    "criteria": {
-      "has_needed_dye": "2026-05-26 23:23:22 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/decorations/cobblestone_wall_from_stone_stonecutting": {
     "criteria": {
       "has_stone": "2026-05-26 22:38:22 +0000"
@@ -7055,51 +7037,21 @@
     },
     "done": true
   },
-  "minecraft:recipes/misc/yellow_dye_from_golden_dandelion": {
-    "criteria": {
-      "has_golden_dandelion": "2026-05-26 23:22:52 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/cobblestone_stairs_from_stone_stonecutting": {
     "criteria": {
       "has_stone": "2026-05-26 22:38:22 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/decorations/dye_red_bed": {
+  "minecraft:recipes/building_blocks/cobblestone_from_stone_stonecutting": {
     "criteria": {
-      "has_needed_dye": "2026-05-26 23:24:51 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/dye_purple_carpet": {
-    "criteria": {
-      "has_needed_dye": "2026-05-26 23:23:22 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/food/suspicious_stew_from_golden_dandelion": {
-    "criteria": {
-      "has_golden_dandelion": "2026-05-26 23:22:52 +0000"
+      "has_stone": "2026-05-26 22:38:22 +0000"
     },
     "done": true
   },
   "minecraft:recipes/decorations/dye_orange_carpet": {
     "criteria": {
       "has_needed_dye": "2026-05-26 23:09:55 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/tools/red_bundle": {
-    "criteria": {
-      "has_red_dye": "2026-05-26 23:24:51 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/dye_red_carpet": {
-    "criteria": {
-      "has_needed_dye": "2026-05-26 23:24:51 +0000"
     },
     "done": true
   },
@@ -7115,23 +7067,71 @@
     },
     "done": true
   },
-  "minecraft:recipes/combat/dye_red_harness": {
-    "criteria": {
-      "has_needed_dye": "2026-05-26 23:24:51 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/building_blocks/waxed_copper_lantern_from_honeycomb": {
     "criteria": {
       "has_copper_lantern": "2026-05-26 23:19:12 +0000"
     },
     "done": true
   },
-  "minecraft:recipes/building_blocks/cobblestone_from_stone_stonecutting": {
+  "minecraft:recipes/misc/yellow_dye_from_golden_dandelion": {
     "criteria": {
-      "has_stone": "2026-05-26 22:38:22 +0000"
+      "has_golden_dandelion": "2026-05-26 23:22:52 +0000"
     },
     "done": true
   },
-  "DataVersion": 4786
+  "minecraft:recipes/food/suspicious_stew_from_golden_dandelion": {
+    "criteria": {
+      "has_golden_dandelion": "2026-05-26 23:22:52 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/dye_purple_harness": {
+    "criteria": {
+      "has_needed_dye": "2026-05-26 23:23:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/dye_purple_bed": {
+    "criteria": {
+      "has_needed_dye": "2026-05-26 23:23:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/dye_purple_carpet": {
+    "criteria": {
+      "has_needed_dye": "2026-05-26 23:23:22 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/dye_red_bed": {
+    "criteria": {
+      "has_needed_dye": "2026-05-26 23:24:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/tools/red_bundle": {
+    "criteria": {
+      "has_red_dye": "2026-05-26 23:24:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/decorations/dye_red_carpet": {
+    "criteria": {
+      "has_needed_dye": "2026-05-26 23:24:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/combat/dye_red_harness": {
+    "criteria": {
+      "has_needed_dye": "2026-05-26 23:24:51 +0000"
+    },
+    "done": true
+  },
+  "minecraft:recipes/building_blocks/chiseled_bookshelf": {
+    "criteria": {
+      "has_book": "2026-09-09 02:06:50 +0000"
+    },
+    "done": true
+  },
+  "DataVersion": 4903
 }
