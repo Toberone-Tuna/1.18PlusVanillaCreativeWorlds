@@ -1653,7 +1653,6 @@
   },
   "minecraft:recipes/building_blocks/chiseled_deepslate": {
     "criteria": {
-      "has_cobbled_deepslate_slab": "2022-06-26 01:33:10 +0000",
       "has_the_recipe": "2022-06-26 01:33:10 +0000"
     },
     "done": true
@@ -4948,7 +4947,6 @@
   },
   "minecraft:recipes/building_blocks/chiseled_polished_blackstone": {
     "criteria": {
-      "has_polished_blackstone_slab": "2022-06-26 01:33:10 +0000",
       "has_the_recipe": "2022-06-26 01:33:10 +0000"
     },
     "done": true
@@ -5047,7 +5045,6 @@
   },
   "minecraft:recipes/building_blocks/chiseled_nether_bricks": {
     "criteria": {
-      "has_nether_brick_slab": "2022-06-26 01:33:10 +0000",
       "has_the_recipe": "2022-06-26 01:33:10 +0000"
     },
     "done": true
@@ -6404,9 +6401,7 @@
   },
   "minecraft:recipes/misc/bowl": {
     "criteria": {
-      "has_brown_mushroom": "2022-06-26 01:33:10 +0000",
       "has_mushroom_stew": "2022-06-26 01:33:10 +0000",
-      "has_red_mushroom": "2022-06-26 01:33:10 +0000",
       "has_the_recipe": "2022-06-26 01:33:10 +0000"
     },
     "done": true
@@ -7538,10 +7533,8 @@
   },
   "minecraft:recipes/food/mushroom_stew": {
     "criteria": {
-      "has_brown_mushroom": "2022-06-26 01:33:10 +0000",
       "has_mushroom_stew": "2022-06-26 01:33:10 +0000",
       "has_bowl": "2022-06-26 01:33:10 +0000",
-      "has_red_mushroom": "2022-06-26 01:33:10 +0000",
       "has_the_recipe": "2022-06-26 01:33:10 +0000"
     },
     "done": true
@@ -8200,12 +8193,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/mangrove_hanging_sign": {
-    "criteria": {
-      "has_stripped_logs": "2024-01-07 23:21:33 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/misc/orange_dye_from_torchflower": {
     "criteria": {
       "has_torchflower": "2024-01-22 04:14:18 +0000"
@@ -8392,18 +8379,6 @@
     },
     "done": true
   },
-  "minecraft:recipes/decorations/dark_oak_hanging_sign": {
-    "criteria": {
-      "has_stripped_logs": "2025-01-14 04:04:45 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/oak_hanging_sign": {
-    "criteria": {
-      "has_stripped_logs": "2025-01-14 04:08:37 +0000"
-    },
-    "done": true
-  },
   "minecraft:recipes/misc/bordure_indented_banner_pattern": {
     "criteria": {
       "has_vines": "2025-01-20 05:08:29 +0000"
@@ -8413,12 +8388,6 @@
   "minecraft:recipes/building_blocks/bamboo_planks": {
     "criteria": {
       "has_logs": "2025-03-30 23:24:31 +0000"
-    },
-    "done": true
-  },
-  "minecraft:recipes/decorations/bamboo_hanging_sign": {
-    "criteria": {
-      "has_stripped_logs": "2025-03-30 23:24:31 +0000"
     },
     "done": true
   },
@@ -8584,5 +8553,11 @@
     },
     "done": true
   },
-  "DataVersion": 4786
+  "minecraft:recipes/transportation/poplar_boat": {
+    "criteria": {
+      "in_water": "2026-11-17 01:23:00 +0000"
+    },
+    "done": true
+  },
+  "DataVersion": 5023
 }
